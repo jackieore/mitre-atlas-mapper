@@ -22,3 +22,7 @@ MITRE ATLAS extends ATT&CK for AI-specific threats. As organizations
 deploy LLMs and multi-agent systems, traditional security controls 
 don't cover the new attack surface. This tool helps security teams 
 map AI risks to a standardized framework.
+
+## Built with
+- Python
+- Anthropic Claude API
